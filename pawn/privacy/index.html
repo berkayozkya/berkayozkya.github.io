@@ -60,7 +60,7 @@
   <body>
     <main>
       <header>
-        <p class="muted">Effective date: June 28, 2026</p>
+        <p class="muted">Effective date: November 30, 2026</p>
         <h1>Privacy Policy</h1>
         <p>
           This Privacy Policy explains how Pawn Shop Boss handles information
@@ -71,22 +71,28 @@
       <section>
         <h2>Information We Collect</h2>
         <p>
-          Pawn Shop Boss does not require an account and does not operate its own
-          user database. Game progress and settings are stored locally on your
-          device.
+          Pawn Shop Boss does not require an account to play. You may optionally
+          link an account with Google or Apple to sync game progress across
+          devices. When you link an account, the game stores your account
+          identifier, email address provided by the sign-in provider, and cloud
+          save data.
         </p>
       </section>
 
       <section>
         <h2>Third-Party Services</h2>
         <p>
-          The game may use third-party services for ads, in-app purchases, and
-          purchase validation. These services may process device, purchase, and
-          diagnostic information under their own privacy policies.
+          The game may use third-party services for account linking, cloud saves,
+          ads, in-app purchases, and purchase validation. These services may
+          process account, device, purchase, save, and diagnostic information
+          under their own privacy policies.
         </p>
         <ul>
+          <li>Supabase for optional account linking and cloud save storage</li>
+          <li>Google and Apple for optional sign-in</li>
           <li>Apple App Store for purchases and platform services</li>
           <li>Google AdMob for advertisements</li>
+          <li>Google Analytics for Firebase for optional game measurement</li>
           <li>RevenueCat for purchase management</li>
         </ul>
       </section>
@@ -96,7 +102,32 @@
         <p>
           Progress, settings, and gameplay state are saved locally so the game can
           continue where you left off. Removing the app may delete this local data.
+          If you link an account, a copy of your game progress may also be stored
+          in the cloud for sync.
         </p>
+      </section>
+
+      <section id="account-deletion">
+        <h2>Account Deletion</h2>
+        <p>
+          If you link an account, you can delete it inside the game from Settings
+          &gt; Account Link &gt; Delete Account. Deleting your account removes the
+          Supabase account record and associated cloud save data immediately.
+          Local data on your device remains until you remove the app or clear the
+          app data. Store purchase records and the corresponding RevenueCat
+          entitlement may be retained as required to restore purchases, prevent
+          fraud, and comply with legal obligations; Apple and Google apply their
+          own retention policies to store transactions.
+        </p>
+      </section>
+
+      <section id="analytics">
+<h3>Optional game analytics</h3>
+<p>New releases offer an optional Google Analytics for Firebase setting. Collection is off by default until you choose to allow it in the game's analytics settings. If enabled, the SDK processes usage and session events, app and device properties, an SDK-generated app-instance identifier, and available advertising or purchase measurements. Our custom events use a limited list of game-progress and ad-status fields; they do not include your account email, sign-in identifier or cloud-save contents.</p>
+<p>This choice is separate from advertising consent and Apple's tracking permission. You can turn analytics off in the same settings. Turning it off stops future collection and resets the SDK's analytics data on this device; it does not promise immediate deletion of previously processed server records, store transactions or RevenueCat records. Contact us for a data request. Provider retention and data controls apply. Older releases may not yet include this setting.</p>
+<h3>İsteğe bağlı oyun ölçümü</h3>
+<p>Yeni sürümlerde isteğe bağlı Google Analytics for Firebase ayarı bulunur. Oyunun ölçüm ayarından izin verene kadar veri toplama kapalıdır. İzin verilirse SDK; kullanım ve oturum olaylarını, uygulama ve cihaz özelliklerini, SDK'nin oluşturduğu uygulama örneği kimliğini ve mevcut reklam veya satın alma ölçümlerini işler. Özel olaylarımız sınırlı oyun ilerlemesi ve reklam durumu alanlarını kullanır; hesap e-postası, giriş kimliği veya bulut kayıt içeriği göndermez.</p>
+<p>Bu tercih reklam izninden ve Apple takip izninden ayrıdır. Aynı ayardan kapatıldığında sonraki toplama durur ve cihazdaki SDK ölçüm verileri sıfırlanır; önceden sunucuda işlenmiş kayıtların, mağaza işlemlerinin veya RevenueCat kayıtlarının hemen silineceği anlamına gelmez. Veri talebi için bize ulaşabilirsiniz. Sağlayıcıların saklama ve veri kontrolleri geçerlidir. Eski sürümlerde bu ayar henüz bulunmayabilir.</p>
       </section>
 
       <section>
@@ -110,8 +141,8 @@
       <section>
         <h2>Contact</h2>
         <p>
-          For privacy or support questions, open a request at
-          <a href="https://github.com/berkayozkya/berkayozkya.github.io/issues">GitHub Issues</a>.
+          For privacy or support questions, contact
+          <a href="mailto:berkay.ozkaya.yedek@gmail.com">berkay.ozkaya.yedek@gmail.com</a>.
         </p>
       </section>
     </main>
